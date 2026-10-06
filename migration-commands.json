@@ -1,0 +1,36 @@
+{
+  "project": "ai-agent-literacy",
+  "commands": [
+    {
+      "command": "python3 -m http.server 8000 --bind 127.0.0.1",
+      "evidence_paths": [
+        "index.html"
+      ],
+      "kind": "start",
+      "status": "NOT_RUN",
+      "exit": null
+    },
+    {
+      "command": "python3 scripts/validate_public_site.py",
+      "evidence_paths": [
+        "scripts/validate_public_site.py"
+      ],
+      "kind": "test",
+      "status": "NOT_RUN",
+      "exit": null
+    },
+    {
+      "command": "python3 scripts/build_course.py --output index.html",
+      "evidence_paths": [
+        "scripts/build_course.py",
+        "course_shell.html"
+      ],
+      "kind": "build",
+      "status": "NOT_RUN",
+      "exit": null
+    }
+  ],
+  "install_policy": "Standalone HTML/CSS/JavaScript and Python stdlib builders; no package lock or install.",
+  "data_environment": "No private Profile or learner data. External links are user initiated. Pages action runs on main; migration branch only after parent confirms deployment settings.",
+  "target_status": "TARGET_NOT_TESTED"
+}
