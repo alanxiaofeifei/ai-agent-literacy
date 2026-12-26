@@ -50,7 +50,8 @@ def validate_html(path: Path, language: str, required: list[str], alternate: str
     for text in required:
         if text not in raw: errors.append(f"{path}: missing required text {text!r}")
     if alternate not in raw: errors.append(f"{path}: missing language link {alternate!r}")
-    if "2026-08-22" not in raw: errors.append(f"{path}: missing knowledge verification date")
+    for date in ("2026-08-22", "2026-12-26"):
+        if date not in raw: errors.append(f"{path}: missing knowledge date {date}")
     if not re.search(r"quarter|季度", raw, re.I): errors.append(f"{path}: missing quarterly review note")
     if re.search(r"\b(?:TODO|TBD|FIXME)\b", raw, re.I): errors.append(f"{path}: contains placeholder marker")
     return errors

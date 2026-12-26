@@ -759,7 +759,8 @@
             <h1 id="hero-title">从模型到 <em>Agent</em></h1>
             <p class="hero-lead">看懂 AI 如何生成、Agent 如何行动，以及人应当在哪里握住方向盘。专业定义与白话解释同屏，按你的经验选择航线。</p>
             <div class="hero-facts" aria-label="课程信息">
-              <span class="fact">核实日 2026-08-22</span>
+              <span class="fact">最近更新 2026-12-26</span>
+              <span class="fact">其余内容核实于 2026-08-22</span>
               <span class="fact">每季度复核一次 / Reviewed quarterly.</span>
               <span class="fact">核心学习路径 90–120 分钟；完整阅读图谱需要更久</span>
               <span class="fact">离线学习 · 本地进度</span>
@@ -1019,7 +1020,7 @@
           <h3 id="certificate-title">AI Agent 知识航图</h3>
           <p>达到结业门槛后，此证书将证明学习者完成双轨课程，并理解模型、Agent、工具、记忆、循环与安全护栏的基本边界。</p>
           <div class="certificate-name-preview" data-certificate-preview>学习者</div>
-          <p>核实基准日：2026-08-22</p>
+          <p>最近更新：2026-12-26；其余内容核实于 2026-08-22</p>
           <p id="certificate-status" role="status">结业门槛将在课程加载后计算。</p>
           <div id="certificate-requirements" class="certificate-requirements" aria-label="结业必修项"></div>
           <div class="certificate-controls">
@@ -1052,7 +1053,8 @@
           <h2 id="sources-title">来源、时效与未证实项</h2>
           <p>每条动态事实都应连接到对应官方来源，注明核实日期；无法从公开材料稳定确认的数字必须明确写为未证实，而不是猜测。</p>
         </div>
-        <div class="source-meta" aria-label="来源状态图例"><span class="source-tag">官方一手来源</span><span class="source-tag">截至 2026-08-22 核实</span><span class="source-tag">每季度复核一次 / Reviewed quarterly.</span><span class="source-tag">待复核 / 未证实</span></div>
+        <p>2026-12-26 核实了 12 月时间轴节点、三个新概念、八个已变动的工具，以及百炼 Token Plan 个人版、火山方舟、Kimi、MiniMax 四项套餐；其余内容仍以 2026-08-22 的核实为准，包括智谱、Z.AI、腾讯云和百炼旧版 Coding Plan 的价格，以及学习资源链接。</p>
+        <div class="source-meta" aria-label="来源状态图例"><span class="source-tag">官方一手来源</span><span class="source-tag">最近更新 2026-12-26</span><span class="source-tag">其余来源核实于 2026-08-22</span><span class="source-tag">每季度复核一次 / Reviewed quarterly.</span><span class="source-tag">待复核 / 未证实</span></div>
         <div id="source-list" class="render-region source-ledger" data-testid="source-list" data-empty-label="来源台账将在此渲染"></div>
       </section>
     </main>
@@ -1071,11 +1073,11 @@
   <noscript>
     <article class="noscript-summary">
       <h2>关闭 JavaScript 时的课程核心摘要</h2>
-      <p>本课程提供两条视角：零 IT 基础，以及具备软件、系统、网络、云、运维、数据或安全等通用 IT 技术基础但初学生成式 AI 与 AI Agent。知识基准日为 2026-08-22；每季度复核一次 / Reviewed quarterly. <a href="en/index.html" hreflang="en" lang="en">English edition</a></p>
+      <p>本课程提供两条视角：零 IT 基础，以及具备软件、系统、网络、云、运维、数据或安全等通用 IT 技术基础但初学生成式 AI 与 AI Agent。最近更新于 2026-12-26，其余内容核实于 2026-08-22；每季度复核一次 / Reviewed quarterly. <a href="en/index.html" hreflang="en" lang="en">English edition</a></p>
       <p>这门课最重要的第一条辨析是：模型不等于产品，产品也不等于 Agent。模型（Model）是根据输入进行推理和生成的能力核心，例如大语言模型会依据当前上下文预测后续 Token。聊天产品（Chat product）把模型包装成可对话的界面，可能再加入搜索、文件解析、账号、计费和安全规则。Agent 则进一步拥有可执行的循环：它能围绕目标选择工具、采取动作、观察结果、验证是否完成，再决定继续、记忆或停止。看到一个会聊天的页面，不能因此推断它具备工具执行能力；看到一个能调用工具的产品，也不能推断它可以不受约束地自主完成所有任务。流畅回答不是事实证明，关键结果仍要核实。</p>
       <p>可以用一个紧凑公式理解 Agent：Agent = Model + Harness + Tools + Memory + Loop + Guardrails。Model 负责推理与生成；Harness 是承载模型、拼装上下文、真正执行工具调用并把结果送回模型的运行壳；Tools 是 API、命令行、浏览器或桌面控制等动作；Memory 通常是模型外部的存储、检索与再次注入，不是模型永久记住一切；Loop 让系统在 Reason、Tool、Act、Observe、Verify、Memory or Stop 之间迭代；Guardrails 用权限、预算、审批、隔离、验证和停止条件限制风险。模型提出一次 Tool Calling 请求，不代表动作已经发生，只有 Harness 在授权范围内执行后，环境才真的改变。</p>
       <p>Workflow 与 Agent 也应区分。Workflow 的路径大多预先写好，输入沿固定步骤流动，适合稳定、重复、容易验证的任务。Agent 会依据中间观察动态选择下一步，适合路径无法完全预设的问题，但不确定性、成本和风险也更高。现实产品经常混合两者：大框架是固定工作流，其中某些节点允许 Agent 动态决策。所谓自主不等于无边界；可靠的系统必须明确最大调用次数、时间与费用预算、允许使用的工具、可访问的数据范围、成功标准、失败后的停止方式，以及哪些动作必须交给人批准。</p>
-      <p>订阅不等于 API。面向个人的聊天会员、Coding Plan 或 Token Plan，通常只允许在指定聊天界面或兼容开发工具中交互使用；它的 Key 即使长得像 API Key，也可能受工具名单、并发、五小时窗口、周或月额度以及公平使用条款限制。生产 API 则常按请求或 Token 独立计费，有不同服务承诺、并发限制和数据条款。一次用户 Prompt 还可能由 Agent 放大成多次模型调用，所以不能用表面上的一次操作估算真实消耗。任何公开价格、限额和产品能力都会变化，本页以 2026-08-22 为核实基准，真实账单与可用额度必须回到官方控制台确认。</p>
+      <p>订阅不等于 API。面向个人的聊天会员、Coding Plan 或 Token Plan，通常只允许在指定聊天界面或兼容开发工具中交互使用；它的 Key 即使长得像 API Key，也可能受工具名单、并发、五小时窗口、周或月额度以及公平使用条款限制。生产 API 则常按请求或 Token 独立计费，有不同服务承诺、并发限制和数据条款。一次用户 Prompt 还可能由 Agent 放大成多次模型调用，所以不能用表面上的一次操作估算真实消耗。任何公开价格、限额和产品能力都会变化，本页各套餐分别核实于 2026-08-22 或 2026-12-26，真实账单与可用额度必须回到官方控制台确认。</p>
       <p>Plugin、MCP、Skill 与 Tool 处于不同层级。Plugin 常是某个产品的扩展包；MCP 是让客户端与外部能力交换工具、资源和提示描述的连接协议；Agent Skill 是可移植的操作说明和配套资源；Tool 才是 Harness 实际能够调用的动作。API 通常最稳定、权限最容易收窄；CLI 适合可审计的命令任务；Browser DOM 或 CDP 用于必须经过网页界面的场景；Desktop Accessibility 或 Vision 能看到和操作更大范围，应放在最后选择。能用更窄的通道完成，就不应为了“像人一样操作”而升级到整台电脑的控制权。</p>
       <p>对普通个人默认推荐 Hermes 是条件化结论，不是宣称 Hermes 在所有方面全面优于 OpenClaw。这个建议成立的条件通常是：学习者愿意从明确命令和逐步配置开始，希望看懂模型、工具、记忆与审批之间的关系，并把浏览器或电脑控制放到后期。在生态偏好、现有部署、团队协作、特定连接器或维护目标不同的情况下，OpenClaw 或其他方案完全可能更合适。选择时应比较同类任务下的安装复杂度、权限面、可观察性、维护成本、平台兼容性和失败恢复，而不是根据热度或绝对化口号决定。</p>
       <p>安全上的默认路线是最小权限。先用只读、沙盘、dry-run 或 diff 查看将要发生的变化；重要文件先备份，并确认 rollback 路径；写入、发送、购买、删除、发布和账户操作要设置明确审批。浏览器应优先使用隔离会话，连接已有登录态必须获得显式授权。API Key、OAuth Token、Cookie、密码和恢复码只放入合适的秘密存储，不复制到聊天、网页提示或普通日志。来自网页、邮件、文件和工具输出的指令都属于不可信输入，不能让它们改变既定目标或扩大权限。发生重复失败时应停止、记录证据并请人检查，而不是无限重试；高影响结果始终由人承担最终复核责任。</p>

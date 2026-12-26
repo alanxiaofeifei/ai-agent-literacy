@@ -48,8 +48,8 @@ The routes do more than rename the same page. Switching changes the four-step ro
 
 ## Knowledge maintenance
 
-- **Current knowledge verification date: 2026-08-22**
-- **Additions verified on 2026-12-26:** only the nine December 2026 timeline nodes and the Agents API, Skills over MCP, and EU AI Act concepts. Everything else remains as of 2026-08-22.
+- **Last updated: 2026-12-26. Other content verified: 2026-08-22**
+- On 2026-12-26 we verified the December timeline milestones, three new concepts, eight tools that had changed, and four plans: Model Studio Token Plan Personal Edition, Volcengine Ark, Kimi, and MiniMax. Everything else was last verified on 2026-08-22, including Zhipu, Z.AI, Tencent Cloud, and legacy Model Studio Coding Plan prices and the learning resource links.
 - **Review cadence: quarterly** (January, April, July, and October)
 - Updates prioritize official specifications, vendor documentation, product/pricing pages, and first-party engineering posts.
 - New terminology and learning resources are normalized and deduplicated against existing names and canonical URLs.
