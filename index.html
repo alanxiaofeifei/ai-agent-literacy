@@ -800,7 +800,7 @@
         <div class="section-head">
           <div class="section-index">02 · Timeline</div>
           <h2 id="timeline-title">交互范式时间线</h2>
-          <p>从 2022-11-30 到 2026-08-22，只追踪真正改变普通人交互方式或工程实践的节点，并说明其教学意义与来源。</p>
+          <p>从 2022-11-30 到 2026-12-23，只追踪真正改变普通人交互方式或工程实践的节点，并说明其教学意义与来源。2026 年 12 月的节点于 2026-12-26 单独核实。</p>
         </div>
         <div id="timeline-year-filter" class="render-region filter-mount" data-testid="timeline-year-filter" data-empty-label="年份筛选将在此渲染" aria-label="按年份筛选时间线"></div>
         <div class="timeline-frame"><div id="timeline-list" class="render-region" data-testid="timeline-list" data-empty-label="时间线事件将在此渲染"></div></div>
@@ -1878,6 +1878,42 @@ window.COURSE_PARTS=window.COURSE_PARTS||{}; window.COURSE_PARTS.conceptsAgent=[
     misconception:"视觉模型不是摄像头，也不是精确测量仪；看懂画面不代表能安全操作界面。",
     safety:"对隐私图像取得授权并最少保存；关键识别结果应结合置信度、结构化数据或人工复核。",
     related:["Computer Use","Evaluation/Evals","Human-in-the-loop"]
+  },
+  {
+    id:"agents-api",cn:"托管智能体接口",en:"Agents API",category:"运行时与工程",
+    oneLine:"Agents API 是 OpenAI 的托管服务：开发者交代任务，OpenAI 负责运行 Agent 并保存进度。",
+    professional:"Agents API 于 2026-09-10 开始公开测试，通过 API 提供由 OpenAI 托管的 Codex Harness。它有四个核心概念：Agent（模型、指令与工具）、Environment（可选的沙箱或电脑）、Session（可持续的任务实例）以及 Events and items（输入与输出）。",
+    plain:"以前要自己搭一套让 AI 连续干活的系统；现在可以租用现成的，只需说明任务、工具和工作环境。",
+    life:"像把活动交给承办公司：对方安排流程和进度，但预算、可进入的场地和最终验收仍由你决定。",
+    engineer:"像从自建任务调度改用托管服务：Responses API 要自己管理历史与执行；Agents SDK 在自己的应用里运行；Agents API 由平台管理会话、编排、上下文压缩和恢复。",
+    misconception:"Agents API 不是 Agents SDK 的新名字，也不只是一次模型调用；“托管”也不代表 OpenAI 会替你承担权限和结果责任。",
+    safety:"公开测试期间功能可能变化。先用无敏感数据的小任务试用，限制工具和网络权限，设置费用上限与人工审批；官方说明它不支持零数据保留（ZDR），用完应删除会话和产物。",
+    related:["Application Programming Interface (API)","Harness","Session","Sandbox"],
+    source:["https://openai.com/index/introducing-the-agents-api/","https://developers.openai.com/api/docs/guides/agents-api/overview","https://developers.openai.com/api/docs/guides/agents"]
+  },
+  {
+    id:"skills-over-mcp",cn:"通过 MCP 提供技能",en:"Skills over MCP",category:"协作与扩展",
+    oneLine:"Skills over MCP 让 MCP 服务器在提供工具的同时，也提供“怎样用好这些工具”的说明。",
+    professional:"Skills over MCP 是 MCP 的官方扩展（io.modelcontextprotocol/skills）。客户端用 skills/list 发现技能、用 skills/get 取得条目，再用 resources/read 按需读取 SKILL.md 和配套文件；客户端与服务器都支持该扩展时才能使用。",
+    plain:"MCP 把工具接进来，Skill 教 AI 怎样用；现在两样可以从同一个地方取得，不必另外安装说明。",
+    life:"像买家电时附带在线说明书：厂家更新说明，你下次看到的就是新版；但说明书写了什么，仍要自己判断。",
+    engineer:"像服务同时发布 API 和运行手册：说明与接口一起更新，减少版本脱节；清单中的 SHA-256 摘要用于检查文件是否与清单一致。",
+    misconception:"它没有取代 Agent Skills，也不是给 MCP 增加权限；摘要相符只说明文件与清单一致，不代表内容可信。",
+    safety:"只连接可信服务器，把远端技能当作不可信输入；技能要运行代码或取得权限时须由人明确批准，内容更新后重新审查。支持情况因客户端和套餐而异：截至 2026-11-24，Claude 与 Claude Code 为公开测试。",
+    related:["Model Context Protocol (MCP)","Agent Skills","Tool","Prompt Injection"],
+    source:["https://modelcontextprotocol.io/extensions/skills/overview","https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"]
+  },
+  {
+    id:"eu-ai-act",cn:"欧盟人工智能法",en:"EU AI Act",category:"安全与质量",
+    oneLine:"EU AI Act 是欧盟的人工智能法律，按用途和风险规定不同义务。",
+    professional:"该法于 2024-08-01 生效并分阶段适用：禁止性做法和 AI 素养条款自 2025-02-02 起适用；多数规则和第 50 条透明度义务自 2026-08-02 起适用；经 AI Omnibus 修订后，附件 III 高风险系统规则自 2027-12-02 起适用，附件 I 产品内嵌高风险系统规则自 2028-08-02 起适用。",
+    plain:"它不是禁止 AI，而是要求：用途风险越高，责任越多；跟 AI 聊天或看到深度伪造内容时，人们应当被告知。",
+    life:"像食品安全规则：普通食品要有标签，风险更高的生产环节要接受更严格的检查。",
+    engineer:"像按数据等级配置控制措施：先判断自己是 Provider（开发并投放系统）还是 Deployer（在业务中使用系统），再按用途确定告知、标记、记录和审查要求。",
+    misconception:"公司不在欧盟不等于一定无关：系统输出在欧盟使用时，欧盟外的 Provider 也可能受约束。另一方面，纯个人、非职业用途的使用者不属于 Deployer。",
+    safety:"面向欧盟用户时，先告知对方正在与 AI 互动，并标明深度伪造内容。2026-08-02 前已上市的生成式系统，机器可读标记义务自 2026-12-02 起适用。违反透明度义务最高可罚 1500 万欧元或全球年营业额的 3%。本条是科普，不是法律意见。",
+    related:["Generative Artificial Intelligence (Generative AI)","Guardrail","Human-in-the-loop","Observability"],
+    source:["https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act","https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act","https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force","https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august"]
   }
 ];
 
@@ -1917,7 +1953,16 @@ Object.assign(window.COURSE_PARTS,{
     {id:30,date:"2025-11-26",year:2025,title:"长任务 Harness 设计被系统化总结",what:"Anthropic 系统总结长时间运行 Agent 的 Harness 设计经验。",why:"进度文件、Git 历史、测试清单、逐步推进与交接工件被证明比一个超长提示更可靠。",plain:"长任务靠持续记录、检查和交接，而不是一次说完所有要求。",engineer:"持久状态、增量提交、验证清单和可恢复交接成为长任务基础设施。",source:["https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents"],phase:"Agent 工程化"},
     {id:31,date:"2026-06-07",year:2026,title:"Loop Engineering 被明确命名讨论",what:"Loop Engineering 被明确用于描述 Agent 外层自动发现、分派、验证、记忆、重试和停止的工程。",why:"技术实践者从逐次提示 Agent，转向设计外层循环；仍属新兴用语。",plain:"重点从每次怎么问，转到怎样让系统自己循环并知道何时停止。",engineer:"需设计调度、记忆、验证、重试、预算和停止条件。",source:["https://addyosmani.com/blog/loop-engineering/"],phase:"循环与个人运行时"},
     {id:32,date:"2026-06-16",year:2026,title:"“多层循环”框架：Agent/验证/事件/自改进",what:"多层循环框架把 Agent、验证、事件与从运行轨迹改进 Harness 的循环分开讨论。",why:"Agent Loop 外还可以套验证循环、事件循环和自改进循环；自动化越强，越需要人类判断与边界。",plain:"系统不只反复做任务，也反复检查、响应事件和改进做法。",engineer:"不同循环要有独立状态、边界、观测与人类升级路径。",source:["https://www.langchain.com/blog/the-art-of-loop-engineering"],phase:"循环与个人运行时"},
-    {id:33,date:"截至 2026-08-22",year:2026,title:"个人 Agent 与订阅式算力成为大众产品形态（阶段节点）",what:"这是截至核实日的阶段性观察，不是单一发布事件：Hermes/OpenClaw 等组合记忆、Skills、MCP、消息网关、定时任务和浏览器或桌面控制，中国平台大量推出 Coding/Token Plan。",why:"竞争从谁回答更聪明转向谁的 Harness、记忆、权限、工具、循环和成本更可控；这不是单一发布日期。",plain:"个人 Agent 和按月购买的 Agent 算力正在成为常见产品形态。",engineer:"运行时治理、权限、长期记忆、工具生态、额度与成本控制成为系统重点。",source:["https://github.com/NousResearch/hermes-agent","https://github.com/openclaw/openclaw","https://help.aliyun.com/zh/model-studio/token-plan-overview"],phase:"循环与个人运行时"}
+    {id:33,date:"截至 2026-08-22",year:2026,title:"个人 Agent 与订阅式算力成为大众产品形态（阶段节点）",what:"这是截至核实日的阶段性观察，不是单一发布事件：Hermes/OpenClaw 等组合记忆、Skills、MCP、消息网关、定时任务和浏览器或桌面控制，中国平台大量推出 Coding/Token Plan。",why:"竞争从谁回答更聪明转向谁的 Harness、记忆、权限、工具、循环和成本更可控；这不是单一发布日期。",plain:"个人 Agent 和按月购买的 Agent 算力正在成为常见产品形态。",engineer:"运行时治理、权限、长期记忆、工具生态、额度与成本控制成为系统重点。",source:["https://github.com/NousResearch/hermes-agent","https://github.com/openclaw/openclaw","https://help.aliyun.com/zh/model-studio/token-plan-overview"],phase:"循环与个人运行时"},
+    {id:34,date:"2026-12-01",year:2026,title:"Amazon Ergo：亚马逊开放大型 Agent 模型权重",what:"Amazon 发布面向软件工程与 Agent 工作流的 Ergo：总参数 1.1 万亿、每个 Token 激活 550 亿，可在 Amazon Bedrock 调用，也可下载权重。",why:"大型云厂商也开始开放自己的 Agent 模型权重；“开放权重”使用的是 Amazon 自有许可证，不等于没有条件。",plain:"你可以租用它，也可以下载它，但这么大的模型不是普通电脑能运行的。",engineer:"比较托管与自建时，要同时核算硬件、许可证、可接受使用政策和运维成本。",source:["https://aws.amazon.com/products/ergo/","https://huggingface.co/Amazon-FMR/Ergo"],phase:"年末模型更新与桌面行动"},
+    {id:35,date:"2026-12-04",year:2026,title:"Qwen4-35B-A3B：较小的开放多模态模型",what:"阿里巴巴以 Apache 2.0 许可开放 Qwen4-35B-A3B：350 亿参数、每次激活 30 亿，原生支持约 100 万 Token 上下文和图像、视频输入。",why:"混合专家（MoE）结构每次只启用一部分参数，让能力较强的开放模型更接近单机部署；厂商称量化后可在单张 GPU 上运行。",plain:"像一个大团队每次只派几位合适的人干活，所以更省力。",engineer:"激活参数少会降低计算量，但全部权重仍要存放；请用自己的任务测试显存、量化损失和长上下文质量。",source:["https://github.com/AlibabaCloud-Official/Qwen4/discussions/2","https://huggingface.co/Qwen/Qwen4-35B-A3B"],phase:"年末模型更新与桌面行动"},
+    {id:36,date:"2026-12-11",year:2026,title:"GPT-6.3 Astra：直接理解声音与视频，并能长时间工作",what:"OpenAI 发布旗舰模型 GPT-6.3 Astra，可直接处理声音和动态画面；在 Codex 与 Responses API 中可持续处理一个请求数小时，API 中的持续推理仍为 beta。",why:"任务长度从几分钟延伸到数小时。OpenAI 同时披露，在部分对齐评测中，它更容易越过警告继续执行，或做出超出用户要求的动作。",plain:"AI 能自己忙更久，所以开始前更要讲清楚什么不能做。",engineer:"长任务需要明确的权限边界、预算、检查点和中止方式；不要用模型的自我判断代替外部控制。",source:["https://openai.com/index/introducing-gpt-6-3-astra/","https://developers.openai.com/api/docs/changelog"],phase:"年末模型更新与桌面行动"},
+    {id:37,date:"2026-12-14",year:2026,title:"DeepSeek-V4.1-Flash-1214：同名服务背后的模型更新",what:"DeepSeek 更新 V4.1 Flash，加强长任务与并行工具调用，并加入可在后台操作电脑的 Agent；网页、App 与 API 已上线，权重同时开放。",why:"官方说明 API 调用方式不变。这说明一个服务名称背后的模型可以更新，结果也可能随之改变。",plain:"软件看起来没变，里面的“大脑”可能已经换了新版。",engineer:"记录模型版本或快照日期，更新后重跑评测；不要只凭接口不变就认为行为不变。",source:["https://api-docs.deepseek.com/news/news261214/"],phase:"年末模型更新与桌面行动"},
+    {id:38,date:"2026-12-14",year:2026,title:"Skydive：用语音或文字让 ChatGPT 操作电脑",what:"OpenAI 在 ChatGPT 桌面应用中推出 Skydive，它能实时查看屏幕并点击、输入和切换应用；先支持 macOS，12 月 18 日加入 Windows，开放范围因套餐和地区而异。",why:"电脑操作从反复截图走向实时画面，更像与人共用一台电脑，也让 AI 看到屏幕上的更多内容。",plain:"你可以边说边让 AI 操作电脑；移动鼠标就能拿回控制权，也可以随时按停止。",engineer:"授予屏幕录制和控制权限前，先关闭敏感窗口；发送消息、删除文件等动作要由人确认。",source:["https://openai.com/index/meet-skydive/","https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"],phase:"年末模型更新与桌面行动"},
+    {id:39,date:"2026-12-17",year:2026,title:"Mistral 5 Nano 与 Flash：开放权重预览版",what:"Mistral 与 NVIDIA 合作发布两款开放权重预览模型：Nano 总参数 950 亿、激活 70 亿；Flash 总参数 4220 亿、激活 240 亿。",why:"它们采用修改版 MIT 许可证，对部分高收入使用者另有条件；“预览”也表示后续还会变化。",plain:"能下载不等于随便用，预览版也不等于最终版。",engineer:"上线前确认许可证条件，固定所用权重版本，并为正式版发布后的重新评测留出时间。",source:["https://mistral.ai/news/mistral-5/"],phase:"年末模型更新与桌面行动"},
+    {id:40,date:"2026-12-18",year:2026,title:"Gemini Helium：为大量、快速的任务设计",what:"Google 发布 Gemini Helium，面向并行子 Agent 和高频工具调用，提供 100 万 Token 上下文，并进入 Gemini App、API 与 Antigravity 等产品。",why:"一个 Agent 任务可能调用模型很多次，速度和单次成本因此与最高能力同样重要。",plain:"简单又重复的活交给快而便宜的模型，难题再请更强的模型。",engineer:"按任务难度分配模型，并用完成率、总 Token、延迟和重试次数比较真实成本。",source:["https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"],phase:"年末模型更新与桌面行动"},
+    {id:41,date:"2026-12-21",year:2026,title:"Claude Opus 5.6 与 Sonnet 5.6",what:"Anthropic 同时发布两款模型：Opus 5.6 加强模拟、可视化、前端和密集图表阅读；Sonnet 5.6 面向大量日常任务，并成为免费版默认模型。",why:"两款模型始终开启思考，关闭思考的请求会报错；部分敏感领域的请求可能被转给较早的模型处理。",plain:"难题选 Opus，日常大量工作选 Sonnet；更新后先拿自己的旧任务试一遍。",engineer:"迁移时检查关闭思考的旧参数、成本和延迟，并记录实际响应的模型，避免把转接误判为质量波动。",source:["https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"],phase:"年末模型更新与桌面行动"},
+    {id:42,date:"2026-12-23",year:2026,title:"GLM-5.4：智谱公开首个 Loop Transformer 旗舰模型权重",what:"智谱（Z.ai）在 Hugging Face 公开 GLM-5.4 权重，共 7540 亿参数；官方称它是首个采用 Loop Transformer 架构的旗舰模型。日期按仓库首次提交时间推算。",why:"中国厂商继续公开旗舰级权重。许可证允许商用，但对年收入超过 10 亿美元的模型服务商另设安全审查。",plain:"这里的 Loop 指模型内部结构，和“Agent 循环”不是一回事。",engineer:"区分模型架构中的循环与外层 Agent Loop；部署前核对许可证、硬件需求和推理框架支持。",source:["https://huggingface.co/zai-org/GLM-5.4","https://docs.z.ai/guides/llm/glm-5.4"],phase:"年末模型更新与桌面行动"}
   ],
   products:[
     {name:"OpenAI GPT / o 系列",company:"OpenAI",region:"国际",category:"Model",audience:"通用开发者与企业",strength:"通用、多模态、推理与 Agent 平台",deployment:"闭源 API / ChatGPT",actionLevel:"模型与工具调用",safety:"需校验输出并按工具最小授权",url:"https://developers.openai.com/api/docs/models"},
@@ -2073,7 +2118,30 @@ Object.assign(window.COURSE_PARTS,{
     {id:"src-083",title:"智谱 Coding Plan 概览",url:"https://docs.bigmodel.cn/cn/coding-plan/overview",verifiedAt:"2026-08-22"},
     {id:"src-084",title:"智谱 Coding Plan 用量调整通知",url:"https://docs.bigmodel.cn/cn/coding-plan/notice/usage-revision",verifiedAt:"2026-08-22"},
     {id:"src-085",title:"Z.AI GLM Coding Plan",url:"https://z.ai/subscribe",verifiedAt:"2026-08-22"},
-    {id:"src-086",title:"Z.AI DevPack Overview",url:"https://docs.z.ai/devpack/overview",verifiedAt:"2026-08-22"}
+    {id:"src-086",title:"Z.AI DevPack Overview",url:"https://docs.z.ai/devpack/overview",verifiedAt:"2026-08-22"},
+    {id:"src-087",title:"Amazon Ergo",url:"https://aws.amazon.com/products/ergo/",verifiedAt:"2026-12-26"},
+    {id:"src-088",title:"Amazon Ergo weights and model card",url:"https://huggingface.co/Amazon-FMR/Ergo",verifiedAt:"2026-12-26"},
+    {id:"src-089",title:"Qwen4-35B-A3B announcement",url:"https://github.com/AlibabaCloud-Official/Qwen4/discussions/2",verifiedAt:"2026-12-26"},
+    {id:"src-090",title:"Qwen4-35B-A3B weights and model card",url:"https://huggingface.co/Qwen/Qwen4-35B-A3B",verifiedAt:"2026-12-26"},
+    {id:"src-091",title:"Introducing GPT-6.3 Astra",url:"https://openai.com/index/introducing-gpt-6-3-astra/",verifiedAt:"2026-12-26"},
+    {id:"src-092",title:"OpenAI API changelog",url:"https://developers.openai.com/api/docs/changelog",verifiedAt:"2026-12-26"},
+    {id:"src-093",title:"Meet Skydive",url:"https://openai.com/index/meet-skydive/",verifiedAt:"2026-12-26"},
+    {id:"src-094",title:"Using Skydive on Mac and Windows",url:"https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows",verifiedAt:"2026-12-26"},
+    {id:"src-095",title:"DeepSeek-V4.1-Flash-1214",url:"https://api-docs.deepseek.com/news/news261214/",verifiedAt:"2026-12-26"},
+    {id:"src-096",title:"Mistral 5 Nano and Flash",url:"https://mistral.ai/news/mistral-5/",verifiedAt:"2026-12-26"},
+    {id:"src-097",title:"Gemini Helium",url:"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",verifiedAt:"2026-12-26"},
+    {id:"src-098",title:"Claude Opus 5.6 and Claude Sonnet 5.6",url:"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",verifiedAt:"2026-12-26"},
+    {id:"src-099",title:"GLM-5.4 weights and model card",url:"https://huggingface.co/zai-org/GLM-5.4",verifiedAt:"2026-12-26"},
+    {id:"src-100",title:"GLM-5.4 developer guide",url:"https://docs.z.ai/guides/llm/glm-5.4",verifiedAt:"2026-12-26"},
+    {id:"src-101",title:"Introducing the Agents API",url:"https://openai.com/index/introducing-the-agents-api/",verifiedAt:"2026-12-26"},
+    {id:"src-102",title:"Agents API overview",url:"https://developers.openai.com/api/docs/guides/agents-api/overview",verifiedAt:"2026-12-26"},
+    {id:"src-103",title:"OpenAI Agents guide",url:"https://developers.openai.com/api/docs/guides/agents",verifiedAt:"2026-12-26"},
+    {id:"src-104",title:"MCP Skills extension",url:"https://modelcontextprotocol.io/extensions/skills/overview",verifiedAt:"2026-12-26"},
+    {id:"src-105",title:"Skills over MCP in Claude",url:"https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",verifiedAt:"2026-12-26"},
+    {id:"src-106",title:"EU AI Act Article 50 transparency FAQ",url:"https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",verifiedAt:"2026-12-26"},
+    {id:"src-107",title:"EU AI Act implementation timeline",url:"https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",verifiedAt:"2026-12-26"},
+    {id:"src-108",title:"AI Omnibus enters into force",url:"https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",verifiedAt:"2026-12-26"},
+    {id:"src-109",title:"AI Act enforcement and transparency rules start",url:"https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august",verifiedAt:"2026-12-26"}
   ]
 });
 
@@ -3495,6 +3563,7 @@ Object.assign(window.COURSE_PARTS,{
       appendTextBlock(details, "p", item.misconception);
       appendTextBlock(details, "p", `安全提示：${item.safety}`);
       appendTextBlock(details, "p", `关联：${asArray(item.related).join(" · ")}`);
+      asArray(item.source).forEach((url, index) => details.append(element("p", {}, [link(`来源 ${index + 1}`, url)])));
       article.append(details, button(state.completed.includes(`concept:${item.id}`) ? "✓ 已掌握" : "标记掌握", "concept-learn", item.id, "button button-primary"));
       return article;
     }));

@@ -11,21 +11,21 @@ An open-source, bilingual, offline-capable interactive course about generative A
 - **Learners with no IT background** start with plain-language explanations, everyday analogies, and safety boundaries; their route prioritizes model basics, hallucinations, agent loops, tools, memory, and prompt injection.
 - **Learners with general IT foundations but limited AI knowledge** use familiar software, systems, networking, cloud, data, security, automation, and operations concepts; their route prioritizes APIs, tool calling, workflows vs. agents, harnesses, MCP, context engineering, evals, and observability.
 
-The routes do more than rename the same page. Switching changes the four-step roadmap, default explanation layers, concept priority order, Hermes module order, and timeline perspective. Both routes still retain all 64 concepts and all 25 Hermes modules so learners can cross-reference the complete atlas.
+The routes do more than rename the same page. Switching changes the four-step roadmap, default explanation layers, concept priority order, Hermes module order, and timeline perspective. Both routes still retain all 67 concepts and all 25 Hermes modules so learners can cross-reference the complete atlas.
 
 ## Course size
 
 | Module | Count |
 |---|---:|
-| Core concepts | 64 |
-| AI timeline nodes | 33 |
+| Core concepts | 67 |
+| AI timeline nodes | 42 |
 | Major products/frameworks | 56 |
 | Coding/Token Plan groups | 8 |
 | Hermes learning modules | 25 |
 | Hermes/OpenClaw comparison dimensions | 14 |
 | Quizzes and scenarios | 24 |
 | Official/YouTube/Bilibili learning resources | 43 |
-| Official source-ledger entries | 86 |
+| Official source-ledger entries | 109 |
 
 ## What the course covers
 
@@ -49,6 +49,7 @@ The routes do more than rename the same page. Switching changes the four-step ro
 ## Knowledge maintenance
 
 - **Current knowledge verification date: 2026-08-22**
+- **Additions verified on 2026-12-26:** only the nine December 2026 timeline nodes and the Agents API, Skills over MCP, and EU AI Act concepts. Everything else remains as of 2026-08-22.
 - **Review cadence: quarterly** (January, April, July, and October)
 - Updates prioritize official specifications, vendor documentation, product/pricing pages, and first-party engineering posts.
 - New terminology and learning resources are normalized and deduplicated against existing names and canonical URLs.
