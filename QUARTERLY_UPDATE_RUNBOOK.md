@@ -1,13 +1,12 @@
 # Quarterly Update Runbook / 季度更新执行手册
 
-This repository is reviewed every quarter. The live Hermes scheduled job owns the automated run; this document keeps the process auditable for contributors.
+This repository is reviewed every quarter. Alan maintains it by hand; this document is the checklist for each review and keeps the process auditable for contributors.
 
-本仓库每季度复核一次。实际自动执行由 Alan 的 Hermes 定时任务负责；本文档记录公开、可审计的更新流程。
+本仓库每季度复核一次。课程由 Alan 人工维护；本文档是每次复核的检查清单，也记录公开、可审计的更新流程。
 
 ## Schedule / 时间
 
 - January 1, April 1, July 1, October 1
-- 09:00 Asia/Shanghai when the scheduler host uses Asia/Shanghai
 
 ## Required update lanes / 必查范围
 
