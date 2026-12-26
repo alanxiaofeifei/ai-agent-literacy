@@ -2,7 +2,7 @@
 
 **调查日为 2026-11-30（UTC+7），复核窗口为 2026-08-22 至 2026-11-30，含首尾两日。** 基线为 `alanxiaofeifei/ai-agent-literacy` 的 `main` 与 `origin/main`，均指向 `2e3469c0f1099b86b992ed57059ef7efed38c9ae`（08-23）。课程知识核实日为 **2026-08-22**。Alan 于 11-30 00:09 确认本次 M0 只出差异报告。本步不改仓库，不更新全站核实日。课程发布于 [GitHub Pages](https://alanxiaofeifei.github.io/ai-agent-literacy/)。
 
-> **2026-12-26 复核提示：** 正文、逐项表和下方计数保留 11-30 的调查记录，只改正了出处链接和一处读取标签。按 12-26 复核，未核实项由 30 项减至 **13 项**；另有数条结论已经过时，编辑课程前请先看[第 6 节](#6-2026-12-26-复核记录)。
+> **2026-12-26 复核提示：** 正文、逐项表和下方计数保留 11-30 的调查记录，只改正了出处链接和一处读取标签。按 12-26 复核，未核实项由 30 项减至 **11 项**；另有数条结论已经过时，编辑课程前请先看[第 6 节](#6-2026-12-26-复核记录)。
 
 | 范围 | 应查 | 实查（中 / 英） | 变更 | 未变 | 未核实 |
 | --- | --- | --- | --- | --- | --- |
@@ -335,13 +335,18 @@
 | YouTube 28 | 标题和频道一致；片长由[作者课程站](<https://karpathy.ai/zero-to-hero.html>)的 1h56m 佐证 |
 | Bilibili 十项（34–43） | 标题、UP 主均一致。课程写明的集数也一致：74、35、27、21、6、4 集。36 与 42 是同一合集的 P1 和 P6，页面写明已获李宏毅老师转载许可。35 的上传者并非官方，页面未说明授权 |
 
-**13 项仍未核实：**
+**2 项可改为已核实，有实质变化：**
+
+| 条目 | 官方页面能支持的内容 |
+| --- | --- |
+| `volcengine-coding` | [官方说明](<https://docs.volcengine.com/docs/ark/coding-plan-personal-new-user-promotion?lang=zh>)（12-24 更新）写明新老用户均按原价购买：Lite 40 元/月或 120 元/季，Pro 200 元/月或 600 元/季。活动页的下单组件仍显示“价格查询中” |
+| `minimax-token` | [活动页](<https://platform.minimax.cn/docs/m-plan/monthly-offer>)列原价 Go 49、Explore 119、Build 469 元/月，首月优惠已于 10-14 结束。新增 Scale 档，[订阅页](<https://code.minimax.cn/about>)标 1,299 元但未注明周期。年付按 10 个月收费；旧 Token Plan 用户自动续费时价格和权益不变 |
+
+**11 项仍未核实：**
 
 | 条目 | 仍缺什么 |
 | --- | --- |
 | 通义千问 Qwen | [官方公告](<https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max>)只说较小的 Qwen4 型号将开放权重，没有说明 Max。[Qwen 的 Hugging Face 主页](<https://huggingface.co/Qwen>)已有 Qwen4-35B-A3B，未见 Qwen4-Max。不能写成 Max 已开放权重 |
-| `volcengine-coding` | 活动页仍显示“价格查询中”，当前实付价未知 |
-| `minimax-token` | M Plan 文档没有金额。已补到：新增 Scale 档（Go 的 33 倍用量）、年付按 10 个月收费、旧 Token Plan 用户按原价原权益续费 |
 | `zhipu-glm-coding` | 新客人民币价仍读不到。[老用户说明](<https://docs.bigmodel.cn/cn/coding-plan/notice/usage-revision>)中的 49/149/469 元只适用于 V1 用户续费或升级到 V2，不能当新客价 |
 | `zai-glm-coding` | 官方文档只写每月 18 美元起，Pro、Max 金额未列 |
 | AWS Skill Builder（14） | 入口页只返回 JavaScript 提示。[AWS 培训页](<https://aws.amazon.com/training/learn-about/machine-learning/>)列有生成式 AI 课程，可作备用入口 |

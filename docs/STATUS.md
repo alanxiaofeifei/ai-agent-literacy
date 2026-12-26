@@ -21,7 +21,7 @@
     - Gemini CLI → Antigravity CLI：个人免费 / Google AI Pro / Ultra 自 2026-06-18 起旧 CLI 不再处理请求，新入口为 Antigravity CLI；企业独立合同及部分旧付费密钥另有过渡规则，课程不能写成“所有账号均无法使用旧 CLI”。
 - **M0 报告复核（2026-12-26）**，详见报告第 6 节
   - Sora 停用说明的错误链接已改正（共两处）；API 停用日 2026-09-24 经官方页面确认无误。
-  - 未核实项由 30 项减至 **13 项**：Qwen4-Max 权重 1 项、订阅现价 4 项、AWS 课程入口 1 项、YouTube 片长 7 项。
+  - 未核实项由 30 项减至 **11 项**：Qwen4-Max 权重 1 项、智谱与 Z.AI 订阅现价 2 项、AWS 课程入口 1 项、YouTube 片长 7 项。
   - 发现数条结论已过时，包括 ChatGPT agent mode 停用、Cursor 更名 Grok Build、CodeBuddy 更名 WorkBuddy Code、Kimi Code 取消周限。M1 须以报告第 6 节为准。
   - 课程页面与全站核实日仍未改动。
 
