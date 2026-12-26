@@ -25,7 +25,7 @@ The routes do more than rename the same page. Switching changes the four-step ro
 | Hermes/OpenClaw comparison dimensions | 14 |
 | Quizzes and scenarios | 24 |
 | Official/YouTube/Bilibili learning resources | 43 |
-| Official source-ledger entries | 109 |
+| Official source-ledger entries | 122 |
 
 ## What the course covers
 
