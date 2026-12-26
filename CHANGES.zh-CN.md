@@ -2,9 +2,9 @@
 
 ## 2026-12-26 · 过时工具与订阅信息更新
 
-- 工具：Gemini CLI 改为 Antigravity CLI（注明企业授权与付费 Key 用户例外）；Windsurf 更名 Devin Desktop；Roo Code 标为已停服；AutoGen 标为已归档并指向 Microsoft Agent Framework。
+- 工具：Gemini CLI 改为 Antigravity CLI（注明企业授权与付费 Key 用户例外）；Windsurf 更名 Devin Desktop；Roo Code 标为已停服；AutoGen 标为已归档并指向 Microsoft Agent Framework；Cursor 更名 Grok Build；CodeBuddy Code 更名 Tencent WorkBuddy Code；ChatGPT Agent 模式标为已停用。
 - 订阅：按官方页面重写百炼 Token Plan 个人版、火山方舟 Coding Plan、Kimi 会员和 MiniMax M Plan 四项。
-- 来源台账新增 src-120 至 src-131；中英文同步。仅上述条目的核实日为 2026-12-26，全站知识核实日仍为 2026-08-22。
+- 来源台账新增 src-120 至 src-132；中英文同步。仅上述条目的核实日为 2026-12-26，全站知识核实日仍为 2026-08-22。
 
 ## 2026-08-23 · 双路线差异增强
 
