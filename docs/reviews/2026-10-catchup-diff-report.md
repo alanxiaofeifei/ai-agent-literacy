@@ -2,6 +2,8 @@
 
 **调查日为 2026-11-30（UTC+7），复核窗口为 2026-08-22 至 2026-11-30，含首尾两日。** 基线为 `alanxiaofeifei/ai-agent-literacy` 的 `main` 与 `origin/main`，均指向 `2e3469c0f1099b86b992ed57059ef7efed38c9ae`（08-23）。课程知识核实日为 **2026-08-22**。Alan 于 11-30 00:09 确认本次 M0 只出差异报告。本步不改仓库，不更新全站核实日。课程发布于 [GitHub Pages](https://alanxiaofeifei.github.io/ai-agent-literacy/)。
 
+> **2026-12-26 复核提示：** 正文、逐项表和下方计数保留 11-30 的调查记录，只改正了出处链接和一处读取标签。按 12-26 复核，未核实项由 30 项减至 **13 项**；另有数条结论已经过时，编辑课程前请先看[第 6 节](#6-2026-12-26-复核记录)。
+
 | 范围 | 应查 | 实查（中 / 英） | 变更 | 未变 | 未核实 |
 | --- | --- | --- | --- | --- | --- |
 | 产品 | 56 | 56 / 56 | 47 | 8 | 1 |
@@ -49,7 +51,7 @@
 以下先列有明确日期及生效边界的变化，再列已由产品正文确认、但原始发布日期仍不完整的变化。
 
 1. **P0 · 百炼变的是计量周期和扣费对象。** 四档个人套餐按订阅月发放额度；11-09 19:00 调额后，存量订阅补齐当期额度，Pro 价格在下个订阅周期才变。11-25 09:00，`qwen4-max-preview` 退役，旧 ID 调用转给 `qwen4-max`，扣费和用量统计一起切换。一个配置仍能返回结果，不能据此判断预算仍按预览折扣消耗。[11-09 降价通知，已打开正文](<https://www.aliyun.com/notice/118815>)；[个人版定价及权益，已打开正文](<https://help.aliyun.com/zh/model-studio/token-plan-personal-overview>)；[产品更新日志，已打开正文](<https://help.aliyun.com/en/model-studio/token-plan-product-updates>)。
-2. **P0 · 旧工具、旧 API、旧促销各有不同的退役证据。** 方舟活动页明确原优惠截至 11-08，新购、续费、升配之后均不享受本次活动权益。AutoGen 在 11-20 变为只读归档。OpenAI 弃用表列 Assistants API 于 08-26 关闭，去向为 Responses API 和 Conversations API；Sora 帮助页另载 API 于 09-24 停止。原产品发布仍是有效历史。[方舟，已打开正文](<https://console.volcengine.com/ark/region%3Acn-beijing/docs/coding-plan-personal-universal-promotion>)；[AutoGen，已打开正文](<https://github.com/microsoft/autogen>)；[OpenAI API 弃用表，已打开正文](<https://developers.openai.com/api/docs/deprecations>)；[Sora 停用说明，已打开正文](<https://help.openai.com/en/articles/8988022-winding-down-the-chatgpt-plugins-beta>)。
+2. **P0 · 旧工具、旧 API、旧促销各有不同的退役证据。** 方舟活动页明确原优惠截至 11-08，新购、续费、升配之后均不享受本次活动权益。AutoGen 在 11-20 变为只读归档。OpenAI 弃用表列 Assistants API 于 08-26 关闭，去向为 Responses API 和 Conversations API；Sora 帮助页另载 API 于 09-24 停止。原产品发布仍是有效历史。[方舟，已打开正文](<https://console.volcengine.com/ark/region%3Acn-beijing/docs/coding-plan-personal-universal-promotion>)；[AutoGen，已打开正文](<https://github.com/microsoft/autogen>)；[OpenAI API 弃用表，已打开正文](<https://developers.openai.com/api/docs/deprecations>)；[Sora 停用说明，已打开正文](<https://help.openai.com/en/articles/20001152-what-to-know-about-sora-discontinuation>)。
 3. **P1 · 模型名要与交付方式配对。** 10-12 的 Muse Wonder 可经 Model API 和 Muse Code 使用，Wonder Full 面向 Muse Code 订户。10-17 的 DeepSeek-V4.1-Flash-1017 有实际权重链接。11-16 的 Qwen4-Max 可在云 API、Token Plan 使用，公告对开放权重的预告指较小型号；Max 的权重开放结论仍未核实。其余型号、渠道与生效粒度列在产品表。[Meta 公告，已打开正文](<https://about.fb.com/news/2026/10/introducing-muse-wonder-models/>)；[DeepSeek 快照，已打开正文](<https://api-docs.deepseek.com/news/news261017/>)；[阿里巴巴公告 PDF，已打开正文](<https://data.alibabagroup.com/ecms-files/1532295521/cecc5998-4c9c-4267-9e18-dafbfe2aa10f/%5BPress%20Release%5D%20Alibaba%20Unveils%20Qwen4-Max.pdf>)。
 4. **P1 · 客户端和运行时改变了审批发生的位置。** Codex 0.172.0 增加终端中嵌套代理的导航和按工具配置审批者；Claude Code 2.1.332 可从 MCP 服务器加载技能；OpenClaw 某些长任务能跨 Gateway 重启继续，Knowledge 需要选择启用。三者分别影响导航、可加载指令和持久化范围。[Codex，已打开正文](<https://github.com/openai/codex/releases/tag/rust-v0.172.0>)；[Claude Code，已打开正文](<https://github.com/anthropics/claude-code/releases/tag/v2.1.332>)；[OpenClaw 版本日志，已打开正文](<https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.11.10.md>)。
 5. **P0 · 买到同价位不一定买到相同权限。** Kimi 新旧前四档人民币连续包月金额看似相同，旧 Andante 可用 Code，新 Go 无 Code；新 Plus 起取消 Code 周限，旧套餐保留。MiniMax 新文档甚至按模态分开频控；M Plan 三档价格没有从购买页读到。本轮只把相应价格保留为历史。[Kimi 新旧权益，已打开正文](<https://www.kimi.com/zh-cn/help/membership/membership-pricing>)；[Code 限额，已打开正文](<https://www.kimi.com/code/docs/kimi-code/membership.html>)；[MiniMax 频控，已打开正文](<https://platform.minimaxi.com/docs/token-plan/faq>)。
@@ -80,7 +82,7 @@
 | `product:百度文心 ERNIE`<br>EN Baidu ERNIE (百度文心) | 已核实-有实质变更 | 中文模型与百度生态；产品 / 云 API | 百度在季度业绩公告中确认 11 月发布 ERNIE 5.5 Flash Preview。 [src-049 · 未能打开正文（跳转文心助手后抓取失败）](<https://yiyan.baidu.com/>)；[ir.baidu.com · 已打开正文](<https://ir.baidu.com/node/14996/pdf>) | 11-16（公司业绩公告） | 11 月，具体日未核实 | 两版原卡同义。两版补 Preview；产品跳转与模型证据分开。 |
 | `product:讯飞星火 Spark`<br>EN iFLYTEK Spark (讯飞星火) | 已核实-有实质变更 | 中文交互与讯飞生态；产品 / API | 讯飞平台仍提供星火 WebSocket API；讯飞在苹果商店的产品说明列 X2.6，支持推理、编码及记忆。API 另有按旧型号升级的说明。 [src-050 · 未能打开正文（仅 JavaScript 提示）](<https://xinghuo.xfyun.cn/>)；[xfyun.cn · 已打开正文](<https://www.xfyun.cn/doc/spark/Web.html>)；[apps.apple.com · 已打开正文](<https://apps.apple.com/cn/app/%E8%AE%AF%E9%A3%9E%E6%98%9F%E7%81%AB-%E6%87%82%E4%BD%A0%E7%9A%84ai%E5%8A%A9%E6%89%8B/id6449919551?platform=vision>) | 未核实 | 未核实 | 两版原卡同义。两版分别写 App 在用型号、API 文档；避免跨入口推断。 |
 | `product:ChatGPT`<br>EN ChatGPT | 已核实-有实质变更 | 问答、写作、多模态、研究与 Agent；Web / App | GPT-6.2 在 ChatGPT 分方案推出，两个型号分工不同，课程的 ChatGPT 首发链接仅适合说明 2022 年起点。 [src-001 · 已打开正文](<https://openai.com/index/chatgpt/>)；[openai.com · 已打开正文](<https://openai.com/index/introducing-gpt-6-2-astra-sol/>) | 11-17 | 11-17 起分批 | 两版原卡同义。两版给聊天卡补当前模型选择与发布说明。 |
-| `product:Claude`<br>EN Claude | 已核实-有实质变更 | 长文档、写作、分析与 Artifacts；Web / App | 11-24 产品日志增加将 Artifacts 安装为 Mac/Windows 应用的 beta；连接器发送和保存文件也在指定计划分批 beta。 [src-037 · 已打开正文](<https://www.anthropic.com/claude>)；[Claude 发布记录 · 已打开正文](<https://support.claude.com/en/articles/12138966-release-notes>) | 11-24 | 11-24 起 | 两版原卡同义。两版补桌面形态、文件写入权限及 beta。 |
+| `product:Claude`<br>EN Claude | 已核实-有实质变更 | 长文档、写作、分析与 Artifacts；Web / App | 11-24 产品日志增加将 Artifacts 安装为 Mac/Windows 应用的 beta；连接器发送和保存文件也在指定计划分批 beta。 [src-037 · 已打开正文](<https://www.anthropic.com/claude>)；[Artifacts 安装为应用 · 已打开正文](<https://claude.com/changelog/install-claude-artifacts-as-apps>)；[Claude 发布记录 · 已打开正文](<https://claude.com/changelog>) | 11-24 | 11-24 起 | 两版原卡同义。两版补桌面形态、文件写入权限及 beta。 |
 | `product:Gemini`<br>EN Gemini | 已核实-有实质变更 | 多模态、搜索与 Workspace 连接；Web / App | Gemini App 的 Pro、Ultra 可在模型选择器中选 Neon。 [src-038 · 已打开正文](<https://gemini.google/about/>)；[Neon 公告 · 已打开正文](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/>)；[blog.google · 已打开正文](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/>) | 11-18（11-23 更新） | 11-18 起逐步开放 | 两版原卡同义。两版注明账号档位，勿写成全员。 |
 | `product:Microsoft Copilot`<br>EN Microsoft Copilot | 已核实-无实质变更 | 搜索、办公与 Windows 生态；Web / App / Microsoft 产品 | 核对个人对话、搜索办公、Windows 与移动入口。Copilot 官网仍提供跨网页、桌面和移动设备的入口。 [src-051 · 已打开正文](<https://copilot.microsoft.com/>) | 未核实 | 未核实 | 两版原卡同义。两版可保留定位，并将跳转到的 copilot.com 记作规范入口。 |
 | `product:Grok`<br>EN Grok | 已核实-有实质变更 | 对话、搜索与 Grok 模型能力；Web / App | xAI 公告已被 SpaceX 收购；核对 Grok 消费端在 Web、iOS、Android 和 X 的入口；厂商页分别提供这些链接。API 型号与推理参数见模型行。 [src-040 · 已打开正文](<https://x.ai/>)；[收购公告 · 已打开正文](<https://x.ai/news/xai-joins-spacex>) | 02-02（窗口前） | 02-02 已宣布完成；具体交割日未核实 | 两版原卡同义。两版补记厂商关系，保留客户端定位，不从 API 日志推断订阅权益。 |
@@ -110,7 +112,7 @@
 | `product:Manus`<br>EN Manus | 已核实-无实质变更 | 云端通用任务 Agent；云端产品 | 核对对用户交付的云端任务入口。官网提供创建幻灯片、网站等任务，厂商对加入 Meta 的说明也载明继续运营服务。 [src-064 · 已打开正文](<https://manus.im/>)；[manus.im · 已打开正文](<https://manus.im/blog/manus-joins-meta-for-next-era-of-innovation>) | 未核实 | 未核实 | 两版原卡同义。两版保留云端定位；归属可增注厂商声明。 |
 | `product:ChatGPT Agent`<br>EN ChatGPT Agent | 已核实-无实质变更 | 研究、浏览器与连接器合流；ChatGPT 云端 | 帮助中心仍给出 agent mode、网页浏览、外部应用与需要登录时交回用户控制的操作流程。 [src-028 · 已打开正文](<https://openai.com/index/introducing-chatgpt-agent/>)；[help.openai.com · 已打开正文](<https://help.openai.com/en/articles/11752874-chatgpt-agent>) | 未核实（帮助页）；旧发布 2025-07-17 | 现行流程起始日未核实 | 两版原卡同义。两版保留网页行动与人工接管，首发页仅作历史。 |
 | `product:Kimi Claw / Kimi Workspace`<br>EN Kimi Claw / Kimi Workspace | 已核实-有实质变更 | 会员体系内云端个人 Agent 与工作区；云端产品 | Kimi Claw 网页的 Workspace 用于取回生成文件；新会员价格页把专属 Kimi Claw 列在 Pro，另有独立桌面产品 Kimi Work。 [src-045 · 未能打开正文（无可读内容）](<https://www.kimi.com/>)；[kimi.com · 已打开正文](<https://www.kimi.com/en/help/kimi-claw/file-transfer>)；[src-079 · 已打开正文](<https://www.kimi.com/zh-cn/help/membership/membership-pricing>)；[kimi.com · 已打开正文](<https://www.kimi.com/help/kimi-work/release-notes>) | 未核实；Work 日志 11-12 | 11-12 为 Work 后台任务版本日；Claw 门槛起始日未核实 | 两版原卡同义。两版拆清 Claw 工作区、会员档位和桌面 Work。 |
-| `product:Claude Cowork`<br>EN Claude Cowork | 已核实-有实质变更 | 面向知识工作的 Agent 工作区；Claude 云端 | 08-25 产品日志列出 Cowork 记忆、可编辑主题和敏感主题设置；11-24 月度回顾可纳入云端 Cowork 任务。 [src-037 · 已打开正文](<https://www.anthropic.com/claude>)；[Claude 发布记录 · 已打开正文](<https://support.claude.com/en/articles/12138966-release-notes>)；[support.claude.com · 已打开正文](<https://support.claude.com/en/articles/12138966-release-notes>) | 08-25、11-24 | 与日志同日，依设置及方案 | 两版原卡同义。两版补可读、可改、可删除的数据边界。 |
+| `product:Claude Cowork`<br>EN Claude Cowork | 已核实-有实质变更 | 面向知识工作的 Agent 工作区；Claude 云端 | 08-25 产品日志列出 Cowork 记忆、可编辑主题和敏感主题设置；11-24 月度回顾可纳入云端 Cowork 任务。 [src-037 · 已打开正文](<https://www.anthropic.com/claude>)；[Cowork 记忆 · 已打开正文](<https://claude.com/changelog/memory-across-chat-and-cowork>)；[月度回顾 · 已打开正文](<https://claude.com/changelog/monthly-recap-comes-to-phones>) | 08-25、11-24 | 与日志同日，依设置及方案 | 两版原卡同义。两版补可读、可改、可删除的数据边界。 |
 | `product:LangGraph / LangChain`<br>EN LangGraph / LangChain | 已核实-无实质变更 | 可控图、状态与 Agent 工程；开源库 / 云服务 | LangGraph 文档和项目仓库仍以有状态、可持续执行的图编排为核心；厂商站另列云服务。 [src-065 · 已打开正文](<https://www.langchain.com/>)；[docs.langchain.com · 已打开正文](<https://docs.langchain.com/oss/python/langgraph/overview>)；[github.com · 已打开正文](<https://github.com/langchain-ai/langgraph>) | 未核实 | 未核实 | 两版原卡同义。两版保留图、状态和检查点。 |
 | `product:Microsoft AutoGen`<br>EN Microsoft AutoGen | 已核实-有实质变更 | 多 Agent 对话与协作；开源框架 | Microsoft 已把 AutoGen 仓库归档，README 明示停止积极维护并指向 Microsoft Agent Framework。 [src-066 · 未能打开正文（仅跳转页）](<https://microsoft.github.io/autogen/>)；[github.com · 已打开正文](<https://github.com/microsoft/autogen>)；[microsoft.github.io · 已打开正文](<https://microsoft.github.io/autogen/stable/>) | README 首发日未核实；GitHub 归档记录 11-20 | 11-20 | 两版原卡同义。两版标为历史研究框架，给新项目列后继入口。 |
 | `product:Microsoft Agent Framework`<br>EN Microsoft Agent Framework | 已核实-有实质变更 | 企业 Agent 编排与集成；SDK / 企业平台 | Microsoft 将 1.0 说明为稳定、面向生产的 AutoGen 后继；当前概览仍把 Go SDK 标为 public preview，语言支持须分列。 [src-067 · 已打开正文](<https://learn.microsoft.com/agent-framework/>)；[learn.microsoft.com · 已打开正文](<https://learn.microsoft.com/en-us/agent-framework/overview/>)；[github.com · 已打开正文](<https://github.com/microsoft/autogen>) | 归档记录 11-20；1.0 首发日未核实 | 11-20 已明确后继关系；1.0 首次可用日未核实 | 两版原卡同义。两版增加框架之间的关系，互链两张卡。 |
@@ -196,9 +198,9 @@
 | Agent Skills 的归属与使用权限 | Agent Skills、工具、插件；Claude Code 产品卡 | 10-22 Anthropic 将标准捐给 AAIF。11-24 的 Claude 公告将 Skills over MCP 标为 public beta，Pro/Max/Ultra 默认开、Team 需管理员启用、Enterprise 在该公告中仍为后续开放。Tasks 与 Elicitation 在该客户端的成熟度另列。可加一个时间线节点讲清远端工具服务也能提供指令，以及谁有权启用；普通 CLI 补丁留在产品表。[捐赠公告，已打开正文](<https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation>)；[客户端支持说明，已打开正文](<https://claude.com/resources/articles/skills-over-mcp-tasks-and-more>) |
 | A2A 项目与 CLI | 时间线 24 的代理协作示例 | 10-01 项目发布 A2A CLI，可发现、联系和管理远端代理。核心仓库 v1.0.1 发布栏为 05-28，变更日志版本栏为 05-26，两者均在窗口前。窗口内新增核心规范版本未核实；可用 CLI 演示发现代理，保留原协议历史。[项目公告，已打开正文](<https://a2a-protocol.org/latest/blog/2026/10/01/introducing-a2a-cli/>)；[版本发布页，已打开正文](<https://github.com/a2aproject/A2A/releases/tag/v1.0.1>)；[项目变更日志，已打开正文](<https://raw.githubusercontent.com/a2aproject/A2A/main/CHANGELOG.md>) |
 | 托管长任务、浏览器审批与恢复 | harness、子代理、人在回路；时间线 23、30；`data_learning*.js` | **建议新增 09-10 节点**，说明 Agents API 公开 beta 把会话、工具及长时执行交给托管运行时。09-29 的同一 API 日志说明，浏览器由 OpenAI 托管，访问网站的审批及登录由应用处理。可与本地 CLI 和开源 Agents SDK 对照，明确谁保存状态、谁处理用户身份。[发布文，已打开正文](<https://openai.com/index/introducing-the-agents-api/>)；[API 日志，已打开正文](<https://developers.openai.com/api/docs/changelog>) |
-| 个人运行时记忆与网关 | 长期/持久记忆、会话搜索、Cron、Gateway；Hermes/OpenClaw 双语比较 | 08-25 Cowork 云端记忆可在 Topics 编辑或删除，敏感主题有设置。11-06 Anthropic 研究可做“回看原始记录再纠错”的阅读材料。OpenClaw 的 11-25 发布明确 Knowledge 是 opt-in，部分任务可跨网关重启；Hermes v0.23.5 列后台压缩空闲网关会话。更新两版比较表时同时给版本、默认值与作用范围。[Cowork 日志，已打开正文](<https://support.claude.com/en/articles/12138966-release-notes>)；[记忆研究，已打开正文](<https://www.anthropic.com/research/components-of-agent-memory>)；[OpenClaw 说明，已打开正文](<https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.11.10.md>)；[Hermes 说明，已打开正文](<https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5>) |
+| 个人运行时记忆与网关 | 长期/持久记忆、会话搜索、Cron、Gateway；Hermes/OpenClaw 双语比较 | 08-25 Cowork 云端记忆可在 Topics 编辑或删除，敏感主题有设置。11-06 Anthropic 研究可做“回看原始记录再纠错”的阅读材料。OpenClaw 的 11-25 发布明确 Knowledge 是 opt-in，部分任务可跨网关重启；Hermes v0.23.5 列后台压缩空闲网关会话。更新两版比较表时同时给版本、默认值与作用范围。[Cowork 日志，已打开正文](<https://claude.com/changelog/memory-across-chat-and-cowork>)；[记忆研究，已打开正文](<https://www.anthropic.com/research/components-of-agent-memory>)；[OpenClaw 说明，已打开正文](<https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.11.10.md>)；[Hermes 说明，已打开正文](<https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5>) |
 | EU AI Act 适用时间 | 双语安全与治理案例，可配“透明度”“人在回路”讲解 | 07-31 欧委会公告说明部分透明度义务 08-02 起适用；07-27 的 AI Omnibus 公告列附件 III 高风险系统规则自 2027-12-02、附件 I 产品中嵌入的高风险系统规则自 2028-08-02 适用。区分互动告知、合成内容透明度与高风险产品分类；这是窗口前已公布的背景及未来生效日。[透明度执法公告，已打开正文](<https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august>)；[AI Omnibus 生效公告，已打开正文](<https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force>) |
-| 历史教程与已停止接口 | 时间线 7、10、20、23；OpenAI Agent Builder 视频 | 节点 7 同日讲 GPTs 和 Assistants API，而 `src-007` 只足以支持 GPTs；另引 DevDay 公告和 2025-08-26 通知、2026-08-26 关闭的 API 弃用表。节点 10 可加“网页/App 04-26、API 09-24 停用”；原 Sora 研究展示保留。节点 20 可注明 Operator 后续并入 ChatGPT agent。11-30 的 Agent Builder 关停计划附在视频旁，给学员迁移入口。[DevDay，已打开正文](<https://openai.com/index/new-models-and-developer-products-announced-at-devday/>)；[API 弃用表，已打开正文](<https://developers.openai.com/api/docs/deprecations>)；[Sora 帮助中心，已打开正文](<https://help.openai.com/en/articles/8988022-winding-down-the-chatgpt-plugins-beta>)；[Operator 更新，已打开正文](<https://openai.com/index/introducing-operator/>) |
+| 历史教程与已停止接口 | 时间线 7、10、20、23；OpenAI Agent Builder 视频 | 节点 7 同日讲 GPTs 和 Assistants API，而 `src-007` 只足以支持 GPTs；另引 DevDay 公告和 2025-08-26 通知、2026-08-26 关闭的 API 弃用表。节点 10 可加“网页/App 04-26、API 09-24 停用”；原 Sora 研究展示保留。节点 20 可注明 Operator 后续并入 ChatGPT agent。11-30 的 Agent Builder 关停计划附在视频旁，给学员迁移入口。[DevDay，已打开正文](<https://openai.com/index/new-models-and-developer-products-announced-at-devday/>)；[API 弃用表，已打开正文](<https://developers.openai.com/api/docs/deprecations>)；[Sora 帮助中心，已打开正文](<https://help.openai.com/en/articles/20001152-what-to-know-about-sora-discontinuation>)；[Operator 更新，已打开正文](<https://openai.com/index/introducing-operator/>) |
 | 日期与历史归因 | 时间线 13、31 | 两版节点 13 都写 2024-06-20，Anthropic 当前网页的 Published 字段显示 2024-06-21；AWS 公告则明载 06-20 已在 Amazon Bedrock 提供。保留 06-20 的渠道证据，另记 Anthropic 当前页面的发布日期；跨时区精确时刻未核实。节点 31 的作者文章可证明其 2026-06-07 已讨论 loop engineering；“最早命名”超出该文证据。[Anthropic 页面，已打开正文](<https://www.anthropic.com/news/claude-3-5-sonnet>)；[AWS 当日上架公告，已打开正文](<https://aws.amazon.com/about-aws/whats-new/2024/06/anthropic-claude-3-5-sonnet-model-bedrock/>)；[作者文章，已打开正文](<https://addyosmani.com/blog/loop-engineering/>) |
 
 ### 4.2 逐条来源审计 · 86 条，不计入 107
@@ -277,7 +279,7 @@
 | `src-068` | [CrewAI](<https://www.crewai.com/>) · 已打开正文；落点 [查看](<https://crewai.com/>) | 规范域名变更，仍为 CrewAI；具体多角色协作例子可再引仓库。 |
 | `src-069` | [Google ADK](<https://google.github.io/adk-docs/>) · 已打开正文；落点 [查看](<https://adk.dev/>) | 旧 Google ADK 文档迁到 adk.dev，仍是同一开发工具包及工作流文档。 |
 | `src-070` | [Dify](<https://dify.ai/>) · 已打开正文 | Dify 厂商页明确列云版、企业部署与自托管社区版。 |
-| `src-071` | [Coze（扣子）](<https://www.coze.cn/>) · 已打开正文 | 扣子云站无可读内容；开源 Coze Studio 的仓库只证明对应发行版，不证明云端套餐权限。 |
+| `src-071` | [Coze（扣子）](<https://www.coze.cn/>) · 未能打开正文（无可读内容） | 扣子云站无可读内容；开源 Coze Studio 的仓库只证明对应发行版，不证明云端套餐权限。 |
 | `src-072` | [n8n](<https://n8n.io/>) · 已打开正文 | 能支持工作流平台；首页的 Nod 开源描述不能证明 n8n 本体按 OSI 开源许可发行。 |
 | `src-073` | [阿里云百炼 Coding Plan](<https://help.aliyun.com/zh/model-studio/coding-plan>) · 已打开正文 | 阿里旧 Coding Plan 页仍列 Pro 标价、限量、滚动请求和交互工具规则。 |
 | `src-074` | [阿里云百炼 Token Plan 个人版](<https://help.aliyun.com/zh/model-studio/token-plan-personal-overview>) · 已打开正文 | 个人权益页改为四档按订阅月计，已不再支持三档、7 天 Credits 的旧说法。 |
@@ -309,3 +311,60 @@
 | 仅剩日期或访问细节的已核实条目 | 对 Kimi 国内新会员生效日、模型权重首次上架日、旧域名改向日等，优先找带日期的原始公告或标签。可见“更新时间”的动态页保留“更新”性质。各资源的地区可播与账号权益按实际验证范围记录。 |
 
 本轮可交付给双语编辑的是逐项差异及证据。后续如经人工审阅进入课程修订，应先处理会把学员带向错误账号、错误价格或已退役服务的行，再补普通型号；全站知识核实日留待课程实际修订并验收后决定。此次只写本报告与本目录研究笔记，未修改任一源码副本。
+
+## 6. 2026-12-26 复核记录
+
+本节覆盖前文与之冲突的内容。复核用网页读取工具打开官方页面，部分页面返回的是带抓取时间的存档副本（多数为 12 月，部分为 9 至 11 月），因此本节的“已核实”指页面正文支持该断言，不等于实测可播放、可购买或可登录。时间仍按 UTC+7 记，另注明者除外。
+
+### 6.1 已改正的出处
+
+| 位置 | 原问题 | 处理 |
+| --- | --- | --- |
+| 第 2 节第 2 条；4.1“历史教程与已停止接口” | Sora 停用说明的链接指向 ChatGPT 插件页，该页没有提到 Sora | 两处均换成 [Sora 停用说明](<https://help.openai.com/en/articles/20001152-what-to-know-about-sora-discontinuation>)。该页写明网页与 App 于 2026-04-26 停用，API 于 2026-09-24 停用；[API 弃用表](<https://developers.openai.com/api/docs/deprecations>)的日期一致 |
+| 3.1 的 Claude、Claude Cowork；4.1“个人运行时记忆与网关” | 旧发布记录网址现在跳到滚动更新的日志首页，已看不到所引日期 | 换成对应条目的固定链接 |
+| 4.2 `src-071` | 标为“已打开正文”，但同一行和 3.1 都写明没有可读内容 | 改为“未能打开正文” |
+
+### 6.2 原 30 项未核实的结果
+
+**17 项可改为已核实，课程断言没有实质变化：**
+
+| 条目 | 官方页面能支持的内容 |
+| --- | --- |
+| DeepLearning.AI 四门课（20–23） | 课程页可读，标题和讲师均可核对。20、22、23 在平台测试期内限时免费，证书需 PRO；21 可免费旁听，评分作业和证书需 Pro 会员（页面标价为年付每月 25 美元、月付 30 美元） |
+| YouTube 24、26 | 标题、频道和片长（27:14、59:48）与课程一致 |
+| YouTube 28 | 标题和频道一致；片长由[作者课程站](<https://karpathy.ai/zero-to-hero.html>)的 1h56m 佐证 |
+| Bilibili 十项（34–43） | 标题、UP 主均一致。课程写明的集数也一致：74、35、27、21、6、4 集。36 与 42 是同一合集的 P1 和 P6，页面写明已获李宏毅老师转载许可。35 的上传者并非官方，页面未说明授权 |
+
+**13 项仍未核实：**
+
+| 条目 | 仍缺什么 |
+| --- | --- |
+| 通义千问 Qwen | [官方公告](<https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max>)只说较小的 Qwen4 型号将开放权重，没有说明 Max。[Qwen 的 Hugging Face 主页](<https://huggingface.co/Qwen>)已有 Qwen4-35B-A3B，未见 Qwen4-Max。不能写成 Max 已开放权重 |
+| `volcengine-coding` | 活动页仍显示“价格查询中”，当前实付价未知 |
+| `minimax-token` | M Plan 文档没有金额。已补到：新增 Scale 档（Go 的 33 倍用量）、年付按 10 个月收费、旧 Token Plan 用户按原价原权益续费 |
+| `zhipu-glm-coding` | 新客人民币价仍读不到。[老用户说明](<https://docs.bigmodel.cn/cn/coding-plan/notice/usage-revision>)中的 49/149/469 元只适用于 V1 用户续费或升级到 V2，不能当新客价 |
+| `zai-glm-coding` | 官方文档只写每月 18 美元起，Pro、Max 金额未列 |
+| AWS Skill Builder（14） | 入口页只返回 JavaScript 提示。[AWS 培训页](<https://aws.amazon.com/training/learn-about/machine-learning/>)列有生成式 AI 课程，可作备用入口 |
+| YouTube 25、27、29、30、31、32、33（七项） | 标题和频道均已核实，30 的 10 集与 31 的 11 课也已核实；只差片长。33 所讲的 Agent Builder 已排定于 11-30 关停，应标为历史视频 |
+
+### 6.3 已过时或需要改写的结论
+
+| 条目 | 12-26 的情况 | 与 11-30 结论的关系 |
+| --- | --- | --- |
+| ChatGPT Agent | [官方帮助页](<https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt>)写明 agent mode 已不再提供，改为在消息框直接描述任务。停用日期未核实 | 原判“无实质变更”不再成立，应改为有实质变更 |
+| Cursor | [官方公告](<https://grok.com/news/cursor-is-now-grok-build>)：2026-11-30 更名 Grok Build | 与调查日同日，原表漏记 |
+| CodeBuddy Code | [腾讯产品页](<https://www.tencentcloud.com/products/acc>)现名 Tencent WorkBuddy Code。更名日 12-15 仅见[媒体报道](<https://i.ifeng.com/c/8ysVcBtmzCo>) | 原判“无实质变更”不再成立 |
+| Kimi Code 周限 | [会员文档](<https://www.kimi.com/code/docs/kimi-code/membership.html>)写明新老套餐均已取消每周额度限制，生效日未标 | 第 2 节第 5 条和 3.2 的“旧套餐保留周限”应删除 |
+| 百炼个人版新客价 | [价格页](<https://help.aliyun.com/zh/model-studio/token-plan-personal-overview>)的截止时间为北京时间 2027-01-01 00:00 | 原写 11-30 截止，已延期 |
+| GLM-5.3-Flash 半价 | 中国版与国际版文档均写至 2027-01-31 | 原写 12-24 截止，已延期 |
+| Skills over MCP | [Claude 公告](<https://claude.com/resources/articles/skills-over-mcp-tasks-and-more>)更新：12-18 起正式可用；Team 与 Enterprise 默认关闭，由组织开启 | 原写公测、Enterprise 后续开放 |
+| OpenAI 旗舰型号 | [API 日志](<https://developers.openai.com/api/docs/changelog>)：12-11 上线 GPT-6.3 Astra | 新增，GPT-6.2 Astra 不再是最新旗舰 |
+| MiniMax | M Plan 文档已列旗舰 M4，发布日未核实 | 新增 |
+
+### 6.4 链接复查范围与仍存疑的出处
+
+- 重点章节、产品表、订阅表和资源表中标为“已打开正文”的主要出处均已逐一重开，除本节所列外，未再发现指向无关页面的链接。原来就标为打不开的首页、同一页面的重复网址没有全部重试。
+- **AutoGen 归档日 11-20 未能复证。** [仓库 README](<https://github.com/microsoft/autogen>) 的归档声明在 11-10 的存档副本中已经存在，且不带日期。“已归档、由 Microsoft Agent Framework 接替”成立，具体日期勿写入课程。
+- 本次未能重开或没有读到正文：Hermes v0.23.5 发布页、Kimi Code 文档首页、Kimi 人民币会员价格页、Claude Academy 首页，以及 ChatGPT agent 旧帮助页。相关结论仍只有 11-30 的读取记录。
+- 3.1 Claude 行中“连接器发送和保存文件”一句，没有找到对应的日志条目，应视为未核实。
+- 12 月的产品变化只记录了复查中遇到的部分，不是完整的 12 月审查。
