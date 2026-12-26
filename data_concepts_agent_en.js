@@ -383,5 +383,41 @@ window.COURSE_PARTS=window.COURSE_PARTS||{}; window.COURSE_PARTS.conceptsAgent=[
     misconception:"A vision model is neither a camera nor a precision instrument; understanding an image does not mean it can operate an interface safely.",
     safety:"Obtain authorization for private images and retain as little as possible; validate critical recognition results with confidence estimates, structured data, or human review.",
     related:["Computer Use","Evaluation/Evals","Human-in-the-loop"]
+  },
+  {
+    id:"agents-api",cn:"Agents API",en:"Agents API",category:"Runtime and Engineering",
+    oneLine:"The Agents API is a managed OpenAI service: a developer assigns the task, and OpenAI runs the agent and saves its progress.",
+    professional:"In public beta since 2026-09-10, the Agents API provides the OpenAI-managed Codex Harness through an API. It has four core concepts: Agent (model, instructions, and tools), Environment (an optional sandbox or computer), Session (a durable task instance), and Events and items (input and output).",
+    plain:"You once had to build your own system to keep AI working through a task; now you can rent one and describe the task, tools, and workspace.",
+    life:"It is like hiring an event company: it manages the process and progress, while you still decide the budget, which rooms it may enter, and whether the result is acceptable.",
+    engineer:"It is like moving from a self-built job scheduler to a managed service: with the Responses API you manage history and execution; the Agents SDK runs inside your application; the Agents API manages sessions, orchestration, context compaction, and recovery.",
+    misconception:"The Agents API is not a new name for the Agents SDK, nor is it just one model call; managed also does not mean OpenAI takes over responsibility for your permissions and results.",
+    safety:"Features may change during the public beta. Start with a small task that has no sensitive data, limit tool and network access, and set a spending cap and human approval. OpenAI says it does not support Zero Data Retention (ZDR), so delete sessions and artifacts when finished.",
+    related:["Application Programming Interface (API)","Harness","Session","Sandbox"],
+    source:["https://openai.com/index/introducing-the-agents-api/","https://developers.openai.com/api/docs/guides/agents-api/overview","https://developers.openai.com/api/docs/guides/agents"]
+  },
+  {
+    id:"skills-over-mcp",cn:"Skills over MCP",en:"Skills over MCP",category:"Collaboration and Extension",
+    oneLine:"Skills over MCP lets an MCP server provide instructions for using its tools well, alongside the tools themselves.",
+    professional:"Skills over MCP is an official MCP extension (io.modelcontextprotocol/skills). A client discovers skills with skills/list, gets an entry with skills/get, and reads SKILL.md and supporting files as needed with resources/read; both client and server must support the extension.",
+    plain:"MCP connects the tools, and a Skill teaches AI how to use them; both can now come from one place, with no separate instructions to install.",
+    life:"It is like an appliance with an online manual: when the maker updates it, you see the new version next time, but you still have to judge what the manual says.",
+    engineer:"It is like a service publishing its API and runbook together: instructions and interfaces update together, reducing version mismatch, while SHA-256 digests check that files match the manifest.",
+    misconception:"It does not replace Agent Skills or add permissions to MCP; a matching digest shows only that a file agrees with the manifest, not that its content is trustworthy.",
+    safety:"Connect only to trusted servers and treat remote skills as untrusted input. Require explicit human approval before a skill runs code or receives permissions, and review it again after updates. Support varies by client and plan: as of 2026-11-24, it was in public beta in Claude and Claude Code.",
+    related:["Model Context Protocol (MCP)","Agent Skills","Tool","Prompt Injection"],
+    source:["https://modelcontextprotocol.io/extensions/skills/overview","https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"]
+  },
+  {
+    id:"eu-ai-act",cn:"EU AI Act",en:"EU AI Act",category:"Safety and Quality",
+    oneLine:"The EU AI Act is the European Union's law on artificial intelligence, setting different duties according to use and risk.",
+    professional:"The Act entered into force on 2024-08-01 and applies in stages: prohibited practices and AI literacy provisions from 2025-02-02; most rules and the Article 50 transparency duties from 2026-08-02; and, as amended by the AI Omnibus, high-risk rules for Annex III systems from 2027-12-02 and for systems embedded in Annex I products from 2028-08-02.",
+    plain:"It does not ban AI. The riskier the use, the greater the responsibility, and people should be told when they are chatting with AI or viewing a deepfake.",
+    life:"It is like food-safety rules: ordinary food needs a label, while riskier production steps face stricter checks.",
+    engineer:"It is like assigning controls by data classification: first decide whether you are a Provider (develops and supplies the system) or a Deployer (uses it in your work), then set notice, marking, record, and review requirements by use.",
+    misconception:"A company outside the EU is not automatically unaffected: a Provider elsewhere may be covered when its system's output is used in the EU. However, someone using AI only for personal, non-professional activity is not a Deployer.",
+    safety:"When serving people in the EU, tell them they are interacting with AI and label deepfakes. For generative systems already on the market before 2026-08-02, the machine-readable marking duty applies from 2026-12-02. Breaches of the transparency duties can bring fines of up to EUR 15 million or 3% of worldwide annual turnover. This entry is educational, not legal advice.",
+    related:["Generative Artificial Intelligence (Generative AI)","Guardrail","Human-in-the-loop","Observability"],
+    source:["https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act","https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act","https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force","https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august"]
   }
 ];

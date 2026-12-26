@@ -485,6 +485,7 @@
       appendTextBlock(details, "p", item.misconception);
       appendTextBlock(details, "p", `安全提示：${item.safety}`);
       appendTextBlock(details, "p", `关联：${asArray(item.related).join(" · ")}`);
+      asArray(item.source).forEach((url, index) => details.append(element("p", {}, [link(`来源 ${index + 1}`, url)])));
       article.append(details, button(state.completed.includes(`concept:${item.id}`) ? "✓ 已掌握" : "标记掌握", "concept-learn", item.id, "button button-primary"));
       return article;
     }));

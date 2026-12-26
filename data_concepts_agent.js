@@ -383,5 +383,41 @@ window.COURSE_PARTS=window.COURSE_PARTS||{}; window.COURSE_PARTS.conceptsAgent=[
     misconception:"视觉模型不是摄像头，也不是精确测量仪；看懂画面不代表能安全操作界面。",
     safety:"对隐私图像取得授权并最少保存；关键识别结果应结合置信度、结构化数据或人工复核。",
     related:["Computer Use","Evaluation/Evals","Human-in-the-loop"]
+  },
+  {
+    id:"agents-api",cn:"托管智能体接口",en:"Agents API",category:"运行时与工程",
+    oneLine:"Agents API 是 OpenAI 的托管服务：开发者交代任务，OpenAI 负责运行 Agent 并保存进度。",
+    professional:"Agents API 于 2026-09-10 开始公开测试，通过 API 提供由 OpenAI 托管的 Codex Harness。它有四个核心概念：Agent（模型、指令与工具）、Environment（可选的沙箱或电脑）、Session（可持续的任务实例）以及 Events and items（输入与输出）。",
+    plain:"以前要自己搭一套让 AI 连续干活的系统；现在可以租用现成的，只需说明任务、工具和工作环境。",
+    life:"像把活动交给承办公司：对方安排流程和进度，但预算、可进入的场地和最终验收仍由你决定。",
+    engineer:"像从自建任务调度改用托管服务：Responses API 要自己管理历史与执行；Agents SDK 在自己的应用里运行；Agents API 由平台管理会话、编排、上下文压缩和恢复。",
+    misconception:"Agents API 不是 Agents SDK 的新名字，也不只是一次模型调用；“托管”也不代表 OpenAI 会替你承担权限和结果责任。",
+    safety:"公开测试期间功能可能变化。先用无敏感数据的小任务试用，限制工具和网络权限，设置费用上限与人工审批；官方说明它不支持零数据保留（ZDR），用完应删除会话和产物。",
+    related:["Application Programming Interface (API)","Harness","Session","Sandbox"],
+    source:["https://openai.com/index/introducing-the-agents-api/","https://developers.openai.com/api/docs/guides/agents-api/overview","https://developers.openai.com/api/docs/guides/agents"]
+  },
+  {
+    id:"skills-over-mcp",cn:"通过 MCP 提供技能",en:"Skills over MCP",category:"协作与扩展",
+    oneLine:"Skills over MCP 让 MCP 服务器在提供工具的同时，也提供“怎样用好这些工具”的说明。",
+    professional:"Skills over MCP 是 MCP 的官方扩展（io.modelcontextprotocol/skills）。客户端用 skills/list 发现技能、用 skills/get 取得条目，再用 resources/read 按需读取 SKILL.md 和配套文件；客户端与服务器都支持该扩展时才能使用。",
+    plain:"MCP 把工具接进来，Skill 教 AI 怎样用；现在两样可以从同一个地方取得，不必另外安装说明。",
+    life:"像买家电时附带在线说明书：厂家更新说明，你下次看到的就是新版；但说明书写了什么，仍要自己判断。",
+    engineer:"像服务同时发布 API 和运行手册：说明与接口一起更新，减少版本脱节；清单中的 SHA-256 摘要用于检查文件是否与清单一致。",
+    misconception:"它没有取代 Agent Skills，也不是给 MCP 增加权限；摘要相符只说明文件与清单一致，不代表内容可信。",
+    safety:"只连接可信服务器，把远端技能当作不可信输入；技能要运行代码或取得权限时须由人明确批准，内容更新后重新审查。支持情况因客户端和套餐而异：截至 2026-11-24，Claude 与 Claude Code 为公开测试。",
+    related:["Model Context Protocol (MCP)","Agent Skills","Tool","Prompt Injection"],
+    source:["https://modelcontextprotocol.io/extensions/skills/overview","https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"]
+  },
+  {
+    id:"eu-ai-act",cn:"欧盟人工智能法",en:"EU AI Act",category:"安全与质量",
+    oneLine:"EU AI Act 是欧盟的人工智能法律，按用途和风险规定不同义务。",
+    professional:"该法于 2024-08-01 生效并分阶段适用：禁止性做法和 AI 素养条款自 2025-02-02 起适用；多数规则和第 50 条透明度义务自 2026-08-02 起适用；经 AI Omnibus 修订后，附件 III 高风险系统规则自 2027-12-02 起适用，附件 I 产品内嵌高风险系统规则自 2028-08-02 起适用。",
+    plain:"它不是禁止 AI，而是要求：用途风险越高，责任越多；跟 AI 聊天或看到深度伪造内容时，人们应当被告知。",
+    life:"像食品安全规则：普通食品要有标签，风险更高的生产环节要接受更严格的检查。",
+    engineer:"像按数据等级配置控制措施：先判断自己是 Provider（开发并投放系统）还是 Deployer（在业务中使用系统），再按用途确定告知、标记、记录和审查要求。",
+    misconception:"公司不在欧盟不等于一定无关：系统输出在欧盟使用时，欧盟外的 Provider 也可能受约束。另一方面，纯个人、非职业用途的使用者不属于 Deployer。",
+    safety:"面向欧盟用户时，先告知对方正在与 AI 互动，并标明深度伪造内容。2026-08-02 前已上市的生成式系统，机器可读标记义务自 2026-12-02 起适用。违反透明度义务最高可罚 1500 万欧元或全球年营业额的 3%。本条是科普，不是法律意见。",
+    related:["Generative Artificial Intelligence (Generative AI)","Guardrail","Human-in-the-loop","Observability"],
+    source:["https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act","https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act","https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force","https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august"]
   }
 ];

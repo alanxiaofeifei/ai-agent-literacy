@@ -485,6 +485,7 @@
       appendTextBlock(details, "p", item.misconception);
       appendTextBlock(details, "p", `Safety note: ${item.safety}`);
       appendTextBlock(details, "p", `Related: ${asArray(item.related).join(" · ")}`);
+      asArray(item.source).forEach((url, index) => details.append(element("p", {}, [link(`Source ${index + 1}`, url)])));
       article.append(details, button(state.completed.includes(`concept:${item.id}`) ? "✓ Mastered" : "Mark as mastered", "concept-learn", item.id, "button button-primary"));
       return article;
     }));
