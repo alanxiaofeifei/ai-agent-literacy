@@ -90,7 +90,7 @@ async def main_async(args):
 
         counts = await cdp.evaluate("window.__COURSE_TEST__.counts()")
         checks["counts"] = counts
-        assert counts["timeline"] == 33 and counts["concepts"] >= 60 and counts["quizzes"] >= 16 and counts["learningResources"] >= 35
+        assert counts["timeline"] == 42 and counts["concepts"] >= 60 and counts["quizzes"] >= 16 and counts["learningResources"] >= 35
         resources = await cdp.evaluate("""(()=>{
           const all=window.COURSE_DATA.learningResources;
           const direct=['https://www.youtube.com/watch?v=wjZofJX0v4M','https://www.bilibili.com/video/BV1yC4y127uj'];
@@ -120,7 +120,7 @@ async def main_async(args):
         checks["beginner_route_profile"] = beginner_route
         assert beginner_route["summary"] and beginner_route["steps"] == 4 and beginner_route["recommended"] == 8
         assert beginner_route["concepts"] == ["generative-ai", "large-language-model", "ai-agent", "hallucination", "tool-calling", "memory", "agent-loop", "prompt-injection"]
-        assert beginner_route["hermes"] == ["first-run", "setup", "model", "tools", "prompting"] and beginner_route["conceptCount"] == 64 and beginner_route["hermesCount"] == 25
+        assert beginner_route["hermes"] == ["first-run", "setup", "model", "tools", "prompting"] and beginner_route["conceptCount"] == 67 and beginner_route["hermesCount"] == 25
         assert beginner_route["active"] != "audience-route-guide" and beginner_route["pressed"] == ["true", "false"] and not beginner_route["guidePressed"]
         certificate_initial = await cdp.evaluate("({disabled:document.querySelector('[data-testid=certificate-print]').disabled,status:document.querySelector('#certificate-status').textContent,requirements:window.__COURSE_TEST__.getCertificateRequirements()})")
         checks["certificate_initial_gate"] = certificate_initial
@@ -147,7 +147,7 @@ async def main_async(args):
 
         timeline = await cdp.evaluate("document.querySelector('[data-action=timeline-year][data-value=\"2024\"]').click(); ({cards:document.querySelectorAll('#timeline-list article').length, years:[...document.querySelectorAll('#timeline-list [class=status-label]')].map(x=>x.textContent.slice(0,4))})")
         checks["timeline_filter"] = timeline
-        assert timeline["cards"] > 0 and timeline["cards"] < 33 and all(y == "2024" for y in timeline["years"])
+        assert timeline["cards"] > 0 and timeline["cards"] < 42 and all(y == "2024" for y in timeline["years"])
 
         modal = await cdp.evaluate("document.querySelector('#timeline-list [data-action=timeline-detail]').click(); ({open:document.querySelector('#course-modal').open,title:document.querySelector('#modal-title').textContent,links:document.querySelectorAll('#modal-content a').length})")
         checks["timeline_modal"] = modal
